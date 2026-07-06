@@ -125,19 +125,19 @@ function render(price) {
         id="priceSlider"
         type="range"
         min="50000"
-        max="300000"
+        max="1500000"
         step="2500"
       />
     </div>
 
     <div style="margin-top:10px;">
       <b>Rent:</b> $<span id="rentLabel"></span>
-      <input id="rentSlider" type="range" min="500" max="3000" step="50">
+      <input id="rentSlider" type="range" min="500" max="10000" step="50">
     </div>
 
     <div style="margin-top:10px;">
       <b>Mgmt %:</b> <span id="mgmtLabel"></span>%
-      <input id="mgmtSlider" type="range" min="0" max="50" step="1">
+      <input id="mgmtSlider" type="range" min="0" max="80" step="1">
     </div>
 
     <hr/>
